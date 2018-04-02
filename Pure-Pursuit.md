@@ -13,6 +13,7 @@ Pure Pursuit is an algorithm for making a robot follow a path. There is also a P
   * [How To Use](#how-to-use)
   * List of VIs
   * Creating Tips
+* Converting From Last Year
 
 
 ## Purpose of this Guide
